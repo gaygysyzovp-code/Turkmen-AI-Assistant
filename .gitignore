@@ -1,0 +1,8 @@
+# Şahsy maglumatlar
+.env
+__pycache__/
+venv/
+
+# Uly model faýllary (eger bar bolsa)
+*.pt
+*.weights
